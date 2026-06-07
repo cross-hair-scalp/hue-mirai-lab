@@ -1,0 +1,24 @@
+{
+  "name": "HUE Mirai Lab by CROSS hair × scalp",
+  "short_name": "HUE Mirai",
+  "description": "HUE Mirai専用 調合計算補助ツール",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f2ec",
+  "theme_color": "#2d2b28",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
